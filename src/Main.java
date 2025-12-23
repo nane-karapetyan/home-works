@@ -34,10 +34,10 @@ public class Main {
         System.out.println("f = " + f);
 
         //3-րդ խնդիր
-        int x = 334344847;
-        int y = 15;
+        int g = 334344847;
+        int t = 15;
 
-        long result = (long) x * y;
+        long result = (long) g * t;
 
         System.out.println(result);
 
